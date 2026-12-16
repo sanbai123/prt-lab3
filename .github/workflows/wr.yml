@@ -1,0 +1,11 @@
+name: wr
+on:
+  workflow_run:
+    workflows: ["seed"]
+    types: [completed]
+permissions: {}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok

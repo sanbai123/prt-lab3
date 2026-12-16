@@ -1,0 +1,9 @@
+name: seed
+on:
+  push:
+permissions: {}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo seed

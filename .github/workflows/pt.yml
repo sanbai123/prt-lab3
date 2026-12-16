@@ -1,0 +1,9 @@
+name: pt
+on:
+  pull_request_target:
+permissions: {}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
